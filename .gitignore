@@ -1,0 +1,11 @@
+bin/
+obj/
+publish/
+publish-check/
+.env
+liquidity_forecast.png
+dry_run_*.png
+*.user
+*.suo
+.vs/
+.DS_Store
